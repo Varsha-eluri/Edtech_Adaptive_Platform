@@ -1,0 +1,11 @@
+user_id,course_id,topic,score,time_spent,completed,preferred_learning_style
+U001,C001,Introduction to AI,85,30,yes,V
+U001,C001,Machine Learning Basics,78,45,no,V
+U002,C002,NLP Fundamentals,92,60,yes,A
+U003,C001,Data Science Overview,65,25,no,K
+U003,C001,Introduction to AI,70,40,yes,K
+U004,C003,Python for Beginners,88,50,yes,V
+U005,C002,NLP Fundamentals,55,30,no,A
+U005,C002,Text Classification,60,35,no,A
+U006,C003,Python for Beginners,95,70,yes,V
+U006,C003,Loops and Conditions,85,40,no,V
